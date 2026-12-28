@@ -24,6 +24,7 @@ Save your AI chat notes as one small encrypted PNG picture, a "Memory Glyph", an
 
 ## Other projects
 
+- [HavenPass Trip Center](https://trip-center.kvmlabs.workers.dev/): plans group flights for mission and NGO teams (routes, team size, supply-tub weight, layover buffers) and exports a group packet. Settings stay on your device.
 - [kvm-labs.github.io](https://github.com/KVM-Labs/kvm-labs.github.io): the KVM Labs website and the hosted Kaleidoscope Glyph app
 
 Earlier experiments (vault1, vault2, vault-legacy) are archived.
