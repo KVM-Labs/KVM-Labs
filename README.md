@@ -24,10 +24,7 @@ Save your AI chat notes as one small encrypted PNG picture, a "Memory Glyph", an
 
 ## Other projects
 
-| Project | What it is |
-| :--- | :--- |
-| [kvm-labs.github.io](https://github.com/KVM-Labs/kvm-labs.github.io) | The KVM Labs website and the hosted Kaleidoscope Glyph app |
-| [AS-NonRev-Vault](https://github.com/KVM-Labs/AS-NonRev-Vault) | Offline tracker for Alaska Airlines non-rev flight loads (unofficial, not affiliated with Alaska Airlines) |
+- [kvm-labs.github.io](https://github.com/KVM-Labs/kvm-labs.github.io): the KVM Labs website and the hosted Kaleidoscope Glyph app
 
 Earlier experiments (vault1, vault2, vault-legacy) are archived.
 
